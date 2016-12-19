@@ -4,3 +4,7 @@
 
 **Instructions:**
 In order to start the game, you must type in your name, and click your follower count and hours spent online. In order to navigate the office party screen, click and hold with your mouse on the arrows on either side of the screen to go left or right. If you wish to talk to a certain group of people, click within the circle boundary of the corresponding group. In the conversations, if there are no options in the boxes, click the screen to continue to read the conversation until you are prompted with a choice.
+
+![](http://sites.bxmc.poly.edu/~laurenblake/Screen%20Shot%202016-12-19%20at%205.03.00%20PM.png)
+![](http://sites.bxmc.poly.edu/~laurenblake/slider.png)
+![](http://sites.bxmc.poly.edu/~laurenblake/gameover.png)
