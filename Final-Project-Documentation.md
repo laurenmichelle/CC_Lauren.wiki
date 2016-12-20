@@ -8,3 +8,5 @@ In order to start the game, you must type in your name, and click your follower 
 ![](http://sites.bxmc.poly.edu/~laurenblake/Screen%20Shot%202016-12-19%20at%205.03.00%20PM.png)
 ![](http://sites.bxmc.poly.edu/~laurenblake/slider.png)
 ![](http://sites.bxmc.poly.edu/~laurenblake/gameover.png)
+
+[Click here to play!](https://github.com/laurenmichelle/CC_Lauren/tree/master/Final_Project_Lauren_Blake/final_project_Lauren_Blake)
